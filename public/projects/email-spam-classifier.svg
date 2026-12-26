@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#080808"/>
+  <g stroke="#CDCBCA" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+  </g>
+  <text x="400" y="64" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.55" font-family="monospace" font-size="12" letter-spacing="3">EMAIL / SMS SPAM CLASSIFIER · NLP</text>
+
+  <rect x="74" y="156" width="166" height="190" rx="12" fill="#0F0F0F" stroke="#CDCBCA" stroke-opacity="0.22"/>
+  <text x="157" y="190" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="11" letter-spacing="1.5">RAW MESSAGE</text>
+  <rect x="96" y="214" width="122" height="10" rx="4" fill="#CDCBCA" fill-opacity="0.35"/>
+  <rect x="96" y="238" width="102" height="10" rx="4" fill="#CDCBCA" fill-opacity="0.22"/>
+  <rect x="96" y="262" width="114" height="10" rx="4" fill="#F04A24" fill-opacity="0.7"/>
+  <text x="157" y="314" text-anchor="middle" fill="#F04A24" font-family="monospace" font-size="10.5">EMAIL / SMS</text>
+
+  <path d="M240 251H280" stroke="#F04A24" stroke-width="2" stroke-dasharray="5 5"/>
+  <polygon points="280,246 292,251 280,256" fill="#F04A24"/>
+
+  <rect x="296" y="128" width="218" height="246" rx="12" fill="#0F0F0F" stroke="#F04A24" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="405" y="162" text-anchor="middle" fill="#F04A24" font-family="monospace" font-size="11" letter-spacing="2">NLP PIPELINE</text>
+  <rect x="322" y="184" width="166" height="32" rx="5" fill="#080808" stroke="#CDCBCA" stroke-opacity="0.18"/>
+  <text x="405" y="204" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="10.5">NLTK TOKENIZE</text>
+  <rect x="322" y="228" width="166" height="32" rx="5" fill="#080808" stroke="#CDCBCA" stroke-opacity="0.18"/>
+  <text x="405" y="248" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="10.5">LEMMATIZATION</text>
+  <rect x="322" y="272" width="166" height="32" rx="5" fill="#080808" stroke="#F04A24" stroke-opacity="0.5"/>
+  <text x="405" y="292" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="700">LOGREG · NB · SVC</text>
+  <text x="405" y="340" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.55" font-family="monospace" font-size="10">FLASK API + CLI</text>
+
+  <path d="M514 212H568" stroke="#F04A24" stroke-width="2" stroke-dasharray="5 5"/>
+  <polygon points="568,207 580,212 568,217" fill="#F04A24"/>
+  <path d="M514 290H568" stroke="#CDCBCA" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="5 5"/>
+  <polygon points="568,285 580,290 568,295" fill="#CDCBCA" fill-opacity="0.55"/>
+
+  <rect x="584" y="176" width="142" height="72" rx="10" fill="#F04A24" fill-opacity="0.16" stroke="#F04A24" stroke-width="1.5"/>
+  <text x="655" y="218" text-anchor="middle" fill="#F04A24" font-family="monospace" font-size="15" font-weight="700">SPAM</text>
+
+  <rect x="584" y="264" width="142" height="72" rx="10" fill="#0F0F0F" stroke="#CDCBCA" stroke-opacity="0.35"/>
+  <text x="655" y="306" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">HAM</text>
+
+  <text x="400" y="446" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.35" font-family="monospace" font-size="10" letter-spacing="2">FIG. 07 — NLP CLASSIFICATION FLOW</text>
+</svg>

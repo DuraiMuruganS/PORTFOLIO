@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#080808"/>
+  <g stroke="#CDCBCA" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+  </g>
+  <text x="400" y="64" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.55" font-family="monospace" font-size="12" letter-spacing="3">SLEEP QUALITY PREDICTOR · SCIKIT-LEARN</text>
+
+  <rect x="84" y="138" width="204" height="232" rx="12" fill="#0F0F0F" stroke="#CDCBCA" stroke-opacity="0.22"/>
+  <text x="186" y="172" text-anchor="middle" fill="#F04A24" font-family="monospace" font-size="11" letter-spacing="2">DAILY HABITS</text>
+  <g fill="#CDCBCA" font-family="monospace" font-size="10.5">
+    <text x="112" y="206">• BEDTIME &amp; DURATION</text>
+    <text x="112" y="236">• CAFFEINE INTAKE</text>
+    <text x="112" y="266">• EXERCISE &amp; SCREEN</text>
+    <text x="112" y="296">• STRESS &amp; MOOD</text>
+    <text x="112" y="326">• INTERRUPTIONS</text>
+  </g>
+
+  <path d="M288 254H336" stroke="#F04A24" stroke-width="2" stroke-dasharray="5 5"/>
+  <polygon points="336,249 348,254 336,259" fill="#F04A24"/>
+
+  <circle cx="436" cy="254" r="76" fill="#0F0F0F" stroke="#CDCBCA" stroke-opacity="0.18" stroke-width="10"/>
+  <path d="M436 178 A76 76 0 1 1 366 284" stroke="#F04A24" stroke-width="10" stroke-linecap="round"/>
+  <text x="436" y="246" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="18" font-weight="700">ML</text>
+  <text x="436" y="268" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.65" font-family="monospace" font-size="10">JOBLIB MODEL</text>
+
+  <path d="M518 254H556" stroke="#F04A24" stroke-width="2" stroke-dasharray="5 5"/>
+  <polygon points="556,249 568,254 556,259" fill="#F04A24"/>
+
+  <rect x="572" y="148" width="144" height="212" rx="12" fill="#0F0F0F" stroke="#F04A24" stroke-opacity="0.6"/>
+  <text x="644" y="182" text-anchor="middle" fill="#F04A24" font-family="monospace" font-size="10.5" letter-spacing="1.5">INSIGHTS</text>
+  <text x="644" y="226" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="22" font-weight="700">SCORE</text>
+  <text x="644" y="266" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.65" font-family="monospace" font-size="10">MATPLOTLIB</text>
+  <text x="644" y="286" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.65" font-family="monospace" font-size="10">SEABORN</text>
+  <rect x="594" y="308" width="100" height="28" rx="4" fill="#F04A24"/>
+  <text x="644" y="326" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">STREAMLIT</text>
+
+  <text x="400" y="446" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.35" font-family="monospace" font-size="10" letter-spacing="2">FIG. 06 — SLEEP QUALITY ML CYCLE</text>
+</svg>

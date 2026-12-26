@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#080808"/>
+  <g stroke="#CDCBCA" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+  </g>
+  <rect x="64" y="130" width="180" height="240" rx="12" fill="#0F0F0F" stroke="#CDCBCA" stroke-opacity="0.2" stroke-width="1.5"/>
+  <text x="154" y="166" text-anchor="middle" fill="#F04A24" font-family="monospace" font-size="11" letter-spacing="2">SENSORS</text>
+  <rect x="88" y="192" width="132" height="44" rx="6" fill="#080808" stroke="#CDCBCA" stroke-opacity="0.16"/>
+  <text x="154" y="219" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="12">SOIL MOISTURE</text>
+  <rect x="88" y="250" width="132" height="44" rx="6" fill="#080808" stroke="#CDCBCA" stroke-opacity="0.16"/>
+  <text x="154" y="277" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="12">DHT11 TEMP/HUM</text>
+  <rect x="88" y="308" width="132" height="40" rx="6" fill="#080808" stroke="#F04A24" stroke-opacity="0.6"/>
+  <text x="154" y="333" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="700">ESP32 NODE</text>
+
+  <path d="M244 250H310" stroke="#F04A24" stroke-width="2" stroke-dasharray="6 5"/>
+  <polygon points="310,245 322,250 310,255" fill="#F04A24"/>
+
+  <rect x="324" y="110" width="176" height="280" rx="12" fill="#0F0F0F" stroke="#F04A24" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="412" y="148" text-anchor="middle" fill="#F04A24" font-family="monospace" font-size="11" letter-spacing="2">AI CORE</text>
+  <circle cx="412" cy="222" r="44" fill="#080808" stroke="#F04A24" stroke-width="2"/>
+  <circle cx="412" cy="222" r="22" fill="#F04A24" fill-opacity="0.18" stroke="#CDCBCA" stroke-opacity="0.4"/>
+  <text x="412" y="226" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="700">CNN</text>
+  <text x="412" y="304" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="11">FLASK + TENSORFLOW</text>
+  <text x="412" y="326" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.6" font-family="monospace" font-size="11">OPENCV LEAF SCAN</text>
+  <rect x="352" y="346" width="120" height="24" rx="4" fill="#F04A24" fill-opacity="0.16" stroke="#F04A24" stroke-opacity="0.45"/>
+  <text x="412" y="362" text-anchor="middle" fill="#F04A24" font-family="monospace" font-size="10" font-weight="700">DISEASE ALERT</text>
+
+  <path d="M500 250H560" stroke="#F04A24" stroke-width="2" stroke-dasharray="6 5"/>
+  <polygon points="560,245 572,250 560,255" fill="#F04A24"/>
+
+  <rect x="574" y="150" width="162" height="200" rx="12" fill="#0F0F0F" stroke="#CDCBCA" stroke-opacity="0.2" stroke-width="1.5"/>
+  <text x="655" y="186" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="11" letter-spacing="2">CLOUD &amp; UI</text>
+  <rect x="598" y="206" width="114" height="28" rx="4" fill="#080808" stroke="#CDCBCA" stroke-opacity="0.16"/>
+  <text x="655" y="224" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11">FIREBASE DB</text>
+  <rect x="598" y="246" width="114" height="28" rx="4" fill="#080808" stroke="#CDCBCA" stroke-opacity="0.16"/>
+  <text x="655" y="264" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="11">LIVE TELEMETRY</text>
+  <rect x="598" y="286" width="114" height="28" rx="4" fill="#F04A24"/>
+  <text x="655" y="304" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">AUTO ALERTS</text>
+
+  <text x="400" y="64" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.55" font-family="monospace" font-size="12" letter-spacing="3">SMART CROP MONITORING · IOT &amp; AI</text>
+  <text x="400" y="446" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.35" font-family="monospace" font-size="10" letter-spacing="2">FIG. 01 — CONCEPTUAL ARCHITECTURE</text>
+</svg>

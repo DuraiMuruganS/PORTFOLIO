@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#080808"/>
+  <g stroke="#CDCBCA" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+  </g>
+  <text x="400" y="64" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.55" font-family="monospace" font-size="12" letter-spacing="3">SKIN DISEASE CLASSIFIER · TRANSFER LEARNING</text>
+
+  <rect x="64" y="160" width="144" height="180" rx="12" fill="#0F0F0F" stroke="#CDCBCA" stroke-opacity="0.22"/>
+  <rect x="86" y="192" width="100" height="100" rx="8" fill="#080808" stroke="#F04A24" stroke-opacity="0.6"/>
+  <circle cx="136" cy="242" r="24" fill="#F04A24" fill-opacity="0.2" stroke="#F04A24" stroke-width="1.5"/>
+  <circle cx="136" cy="242" r="9" fill="#CDCBCA" fill-opacity="0.8"/>
+  <text x="136" y="318" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="10.5">INPUT IMAGE</text>
+
+  <path d="M208 250H252" stroke="#F04A24" stroke-width="2" stroke-dasharray="5 5"/>
+  <polygon points="252,245 264,250 252,255" fill="#F04A24"/>
+
+  <rect x="268" y="128" width="234" height="244" rx="12" fill="#0F0F0F" stroke="#F04A24" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="385" y="160" text-anchor="middle" fill="#F04A24" font-family="monospace" font-size="11" letter-spacing="2">EFFICIENTNETB0</text>
+  <rect x="296" y="182" width="178" height="30" rx="5" fill="#080808" stroke="#CDCBCA" stroke-opacity="0.2"/>
+  <text x="385" y="201" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="11">RESIZE &amp; NORMALIZE</text>
+  <rect x="296" y="224" width="178" height="30" rx="5" fill="#080808" stroke="#F04A24" stroke-opacity="0.5"/>
+  <text x="385" y="243" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">CONV FEATURE LAYERS</text>
+  <rect x="296" y="266" width="178" height="30" rx="5" fill="#080808" stroke="#CDCBCA" stroke-opacity="0.2"/>
+  <text x="385" y="285" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="11">GLOBAL AVG POOL</text>
+  <rect x="296" y="308" width="178" height="36" rx="5" fill="#F04A24"/>
+  <text x="385" y="330" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">7-CLASS SOFTMAX</text>
+
+  <path d="M502 250H546" stroke="#F04A24" stroke-width="2" stroke-dasharray="5 5"/>
+  <polygon points="546,245 558,250 546,255" fill="#F04A24"/>
+
+  <rect x="562" y="148" width="174" height="204" rx="12" fill="#0F0F0F" stroke="#CDCBCA" stroke-opacity="0.22"/>
+  <text x="649" y="182" text-anchor="middle" fill="#CDCBCA" font-family="monospace" font-size="11" letter-spacing="2">STREAMLIT UI</text>
+  <rect x="586" y="206" width="126" height="10" rx="5" fill="#CDCBCA" fill-opacity="0.14"/>
+  <rect x="586" y="206" width="102" height="10" rx="5" fill="#F04A24"/>
+  <rect x="586" y="232" width="126" height="10" rx="5" fill="#CDCBCA" fill-opacity="0.14"/>
+  <rect x="586" y="232" width="64" height="10" rx="5" fill="#CDCBCA" fill-opacity="0.65"/>
+  <rect x="586" y="258" width="126" height="10" rx="5" fill="#CDCBCA" fill-opacity="0.14"/>
+  <rect x="586" y="258" width="42" height="10" rx="5" fill="#CDCBCA" fill-opacity="0.45"/>
+  <rect x="586" y="284" width="126" height="10" rx="5" fill="#CDCBCA" fill-opacity="0.14"/>
+  <rect x="586" y="284" width="24" height="10" rx="5" fill="#CDCBCA" fill-opacity="0.3"/>
+  <text x="649" y="324" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="10.5">TOP PREDICTION</text>
+
+  <text x="400" y="446" text-anchor="middle" fill="#CDCBCA" fill-opacity="0.35" font-family="monospace" font-size="10" letter-spacing="2">FIG. 02 — DERMOSCOPIC CNN PIPELINE</text>
+</svg>
